@@ -1,0 +1,11 @@
+$ node --version
+v24.24.0
+$ node tests/browser.cjs
+Chrome 159.0.8154.113 Playwright 1.62.1
+PASS  offline starter + live animation loop + keyboard reset
+PASS  touch help + pause + charge cancellation + resume
+PASS  three misses + game over + retry
+PASS  pointer jumps + moving platforms + win won / 6 / 10.77 / 5 / 3
+PASS  PNG download 1200x2400 + replay
+PASS  390x844 + 1280x800 / no page errors or HTTP requests
+Exit code 0
